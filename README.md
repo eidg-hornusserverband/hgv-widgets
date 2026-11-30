@@ -33,7 +33,7 @@ kommen.
 
 ## Voraussetzungen
 
-- WordPress 6.0 oder neuer, PHP 7.4 oder neuer
+- WordPress 6.4 oder neuer, PHP 7.4 oder neuer
 - Ein Benutzerkonto mit der Rolle **Administrator** (nur Administratoren
   können Widgets anlegen, bearbeiten und löschen)
 - Der **Webcode** Ihrer Gesellschaft: bei hgverwaltung.ch anmelden, Menü
