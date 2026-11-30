@@ -200,10 +200,10 @@ automatisch. Soll ein Widget sie fest anzeigen, im Konfigurator bearbeiten.
 
 ## Fehler melden
 
-Fehler und Wünsche bitte unter
-[Issues](https://github.com/eidg-hornusserverband/hgv-widgets/issues)
-melden (GitHub-Konto nötig), mit Angabe von Plugin-Version, Link zur
-betroffenen Seite und einer kurzen Beschreibung.
+Fehler und Wünsche bitte über das
+[Formular im HGV-Wiki](https://wiki.hgverwaltung.ch/form/43f02101-44b7-4d6a-926e-d4e148f780eb)
+melden, mit Angabe von Plugin-Version (unter **Plugins** ersichtlich), Link
+zur betroffenen Seite und einer kurzen Beschreibung.
 
 ## Lizenz
 
